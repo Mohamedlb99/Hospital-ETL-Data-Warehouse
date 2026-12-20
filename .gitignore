@@ -1,0 +1,4 @@
+data/raw/
+Log/
+__pycache__/
+*.pyc
